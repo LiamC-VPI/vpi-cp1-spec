@@ -11,6 +11,8 @@ Every `VPI-CP1` sheet encodes a UTF-8 JSON chunk (`v`, `i`, `n`, `d`, `sha256`) 
 
 ## Quick Verification
 ```bash
+git clone https://github.com/LiamC-VPI/vpi-cp1-spec.git
+cd vpi-cp1-spec
 python3 verify_vpi_cp1.py sample_sheet.json
 ```
 
